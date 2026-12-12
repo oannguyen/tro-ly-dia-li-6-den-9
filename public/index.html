@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#145b49">
+  <meta name="description" content="Trợ lý AI hỗ trợ học sinh ôn tập Địa lí lớp 6, 7, 8, 9.">
+  <title>Trợ lý ôn tập Địa lí 6–9</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">ĐL</div>
+      <div>
+        <p class="eyebrow">GÓC HỌC TẬP</p>
+        <h1>Trợ lý ôn tập Địa lí</h1>
+        <p class="subtitle">Đồng hành cùng em ôn tập lớp 6, 7, 8 và 9</p>
+      </div>
+    </header>
+
+    <section class="workspace" aria-label="Khung trò chuyện">
+      <div class="toolbar">
+        <label for="grade">Chọn khối lớp</label>
+        <select id="grade">
+          <option value="6">Lớp 6</option>
+          <option value="7">Lớp 7</option>
+          <option value="8">Lớp 8</option>
+          <option value="9">Lớp 9</option>
+        </select>
+        <button id="clear" class="quiet-button" type="button">Cuộc trò chuyện mới</button>
+      </div>
+
+      <div id="messages" class="messages" aria-live="polite">
+        <article class="message assistant">
+          <div class="avatar">AI</div>
+          <div class="bubble">
+            <strong>Chào em! 👋</strong>
+            <p>Mình là trợ lý ôn tập Địa lí. Em hãy chọn khối lớp, sau đó hỏi về câu hỏi trong đề cương. Mình sẽ giải thích cách làm để em hiểu bài.</p>
+            <p class="hint">Ví dụ: “Hướng dẫn em tính biên độ nhiệt” hoặc “Vì sao khí hậu châu Phi khô nóng?”</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="suggestions" id="suggestions">
+        <button type="button" data-question="Hãy hướng dẫn em cách học phần trắc nghiệm của đề cương.">Cách ôn trắc nghiệm</button>
+        <button type="button" data-question="Hướng dẫn em cách tính nhiệt độ trung bình năm và biên độ nhiệt.">Cách tính nhiệt độ</button>
+        <button type="button" data-question="Giải thích một câu đúng/sai trong đề cương cho em.">Giải câu đúng/sai</button>
+      </div>
+
+      <form id="chat-form" class="composer">
+        <textarea id="question" rows="1" maxlength="1500" placeholder="Nhập câu hỏi của em..." aria-label="Nhập câu hỏi" required></textarea>
+        <button id="send" type="submit" aria-label="Gửi câu hỏi">Gửi</button>
+      </form>
+      <p class="privacy-note">Không nhập họ tên, số điện thoại hoặc thông tin cá nhân. Câu trả lời AI có thể có sai sót; hãy đối chiếu SGK và hướng dẫn của giáo viên.</p>
+    </section>
+    <footer>Trợ lý học tập Địa lí • Dành cho mục đích ôn tập</footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
