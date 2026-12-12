@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: trolydialy69
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-6-luna
+      - key: VECTOR_STORE_GRADE_6
+        sync: false
+      - key: VECTOR_STORE_GRADE_7
+        sync: false
+      - key: VECTOR_STORE_GRADE_8
+        sync: false
+      - key: VECTOR_STORE_GRADE_9
+        sync: false

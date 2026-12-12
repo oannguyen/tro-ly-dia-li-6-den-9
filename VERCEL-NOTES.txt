@@ -1,0 +1,5 @@
+Vercel project notes
+- Static frontend: public/
+- Serverless function: api/chat.js
+- Secrets must be configured in Vercel Environment Variables.
+- Do not commit .env.
